@@ -1,0 +1,33 @@
+<form id="myForm">
+  <input type="text" id="name" name="name" placeholder="Ваше имя">
+  <input type="email" id="email" name="email" placeholder="Ваш email">
+  <button type="submit" id="submitButton">Отправить</button>
+</form>
+
+<script>
+  document.getElementById('submitButton').addEventListener('click', function(event) {
+    // 1. Предотвращаем стандартную отправку формы (перезагрузку страницы)
+    event.preventDefault();
+
+    // 2. Получаем элементы формы по ID
+    const nameInput = document.getElementById('name');
+    const emailInput = document.getElementById('email');
+
+    // 3. Собираем данные
+    const formData = {
+      name: nameInput.value,
+      email: emailInput.value
+    };
+
+    // 4. Обрабатываем данные (например, выводим в консоль)
+    console.log('Данные формы:', formData);
+    alert('Данные отправлены! (Смотри консоль)');
+
+    // Здесь можно отправить данные на сервер с помощью Fetch API
+    // fetch('/api/submit', {
+    //   method: 'POST',
+    // body: JSON.stringify(formData),
+    // headers: { 'Content-Type': 'application/json' }
+    // });
+  });
+</script>

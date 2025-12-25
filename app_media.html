@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лендинг с адаптивной версткой</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+        body {
+            margin: 0px;
+             font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+            
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: blueviolet;
+            
+        }
+        .nav {
+            width: 100%;
+            min-height: 1px;
+            height: 70px;
+            background-color: rgb(164, 5, 232);
+        }
+        .aside {
+            width: 100%;
+            min-height: 1px;
+            height: 800px;
+            background-color: rgb(164, 5, 232);
+        }
+        
+        .main {
+            width: 100%;
+            min-height: 1px;
+            height: 800px;
+            background-color: blueviolet;
+            border-radius: 25% 10%;
+        }
+
+         .footer {
+            width: 100%;
+            min-height: 1px;
+            height: 100px;
+            background-color: rgb(106, 9, 251);
+        }
+
+        article {
+            margin: 10px;
+            padding: 10px;
+            border-radius: 30px;
+        }
+
+         #navbar {
+            margin: 0;
+            padding: 0;
+            list-style-type: none;
+        }
+        #navbar li {
+        border-left: 10px solid #666;
+        border-bottom: 1px solid #666;
+        display: inline-block;
+      }
+        #navbar a {
+        background-color: #949494;
+        color: #fff;
+        padding: 5px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 2em;
+        border-left: 5px solid #33ADFF;
+        width: 300px;
+      }
+
+        @media (min-width:990px) {
+            .nav {
+                flex: 0 0 100%;
+                max-width: 100%;
+                order: 0;
+            }
+            .aside {
+                flex: 0 0 33,333333%;
+                max-width: 33,333333%;
+                order:1;
+            }
+            .main {
+                flex: 0 0 66,666667%;
+                max-width: 66,666667%;
+                order:2;
+            }
+            .footer {
+                flex: 0 0 100%;
+                max-width: 100%;
+                order:3;
+            }
+        }
+         @media (min-width:1400px) {
+            .nav {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+            .aside {
+                flex: 0 0 25%;
+                max-width: 75%;
+
+            }
+            .main {
+                flex: 0 0 75%;
+                max-width: 75%;
+
+            }
+             .footer {
+                flex: 0 0 100%;
+                max-width: 100%;
+                
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <nav class="nav">
+        <ul id="navbar">
+            <li><a href="#">Главная</a></li>
+            <li><a href="#">Новости</a></li>
+            <li><a href="#">Контакты</a></li>
+            <li><a href="#">О нас</a></li>
+        </ul>
+    </nav>
+    <main class="main">
+        <article>
+            <img src="images/image_app.png">
+        </article>
+        <article>
+            <p>Веб-разработчики в сфере культуры играют ключевую роль в оцифровке и популяризации культурного наследия. Они создают платформы, которые позволяют музеям, галереям и историческим местам делиться своими коллекциями и знаниями с аудиторией по всему миру. Благодаря им пользователи могут совершать виртуальные туры по знаменитым музеям, рассматривать произведения искусства в высоком разрешении и узнать подробности об экспонатах, не выходя из дома.</p>
+        </article>
+
+        <article>
+            <p>Одной из главных задач веб-разработчиков в этой области является создание интерактивных и удобных интерфейсов. Важно, чтобы даже пользователи с минимальным опытом работы в интернете могли легко ориентироваться на сайте или в приложении, находить интересующую их информацию и наслаждаться процессом изучения культуры. Это требует глубокого понимания принципов UX/UI дизайна и постоянной работы над улучшением пользовательского опыта.</p>
+        </article>
+    </main>
+    <aside class="aside">
+        ASIDE
+    </aside>
+    <footer  class="footer">
+        Footer
+    </footer>
+</div>
+    
+</body>
+</html>

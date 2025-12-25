@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+h1,h2 {
+  color: brown;
+}
+
+.href01 {
+background-color: rgb(234, 9, 114);
+border-radius: 20%;
+border: 1px  rgb(234, 9, 9) solid;
+
+}
+
+#h1-head {
+background-color: rgb(143, 5, 136);
+border-radius: 30%;
+}
+
+
+a:hover {
+border: 3px rgb(11, 137, 239) solid;
+}
+
+a:active {
+font-size: 30px;
+}
+h3::first-letter {
+  font-size: 200%;
+  color:#888;
+}
+
+h3::before {
+  content:"Сегодня  ";
+  margin-left: 5%;
+  color:blue;
+}
+h3::after {
+  content:"  года";
+  color:blue;
+}
+
+section li {
+  background-color: #dd3;
+  margin-top: 5px;
+  width: 10%;
+}
